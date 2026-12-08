@@ -1,0 +1,72 @@
+<resources>
+    <!-- Default (English) UI. The app shows the language of the alphabet chosen in the settings. -->
+    <string name="app_name">ABC</string>
+
+    <!-- Settings -->
+    <string name="settings_subtitle">Settings for parents</string>
+    <string name="status_active">On · a lesson every %1$d min</string>
+    <string name="status_inactive">Lock is off</string>
+
+    <string name="section_lock">Screen lock</string>
+    <string name="lock_enable">Turn on the lock</string>
+    <string name="lock_enable_hint">After the set time the screen locks. To unlock it, the child has to spell a short word.</string>
+    <string name="lock_interval">How often to lock</string>
+    <string name="minutes_short">%1$d min</string>
+
+    <string name="section_difficulty">Difficulty</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="difficulty_master">Master</string>
+    <string name="difficulty_easy_desc">The child sees a short word in grey and finds its letters one by one among ten. Each found letter gets its color.</string>
+    <string name="difficulty_medium_desc">The same word game, but wrong letters don\'t fade out. After two mistakes the word starts over.</string>
+    <string name="difficulty_hard_desc">The word\'s letters are hidden: the child only hears them and finds them among ten. Each found letter appears in the word. After two mistakes the word starts over.</string>
+    <string name="difficulty_master_desc">The child only hears the word, with no letter hints, and spells it alone. Found letters appear in the word. After two mistakes the word starts over.</string>
+    <string name="level_auto">Raise the level automatically</string>
+    <string name="level_unlocks_needed">Successful unlocks needed to reach the next level:</string>
+    <string name="level_progress">To “%1$s”: %2$d of %3$d</string>
+    <string name="level_top">This is the highest level 🏆</string>
+    <string name="coming_soon">Soon</string>
+
+    <string name="section_alphabet">Alphabet</string>
+
+    <string name="section_sound">Voice</string>
+    <string name="tts_initializing">Checking text-to-speech…</string>
+    <string name="tts_ready">Text-to-speech is ready ✅</string>
+    <string name="tts_missing_data">No voice is installed for this language. Install one or record your own voice.</string>
+    <string name="tts_unavailable">Text-to-speech is not available. Record your own voice 🎤</string>
+    <string name="tts_install">Install a voice</string>
+    <string name="sound_priority_hint">Your recordings play instead of the synthesized voice. Children respond best to mom\'s or dad\'s voice!</string>
+    <string name="prompt_repeat">Repeat the hint every</string>
+    <string name="seconds_short">%1$d s</string>
+    <string name="prompt_repeat_hint">While the child looks for a letter, the voice repeats its name. On the Master level the word is repeated.</string>
+    <string name="record_own_voice">🎤 Record your voice</string>
+
+    <string name="section_permissions">Permission needed</string>
+    <string name="permission_overlay_desc">Allow “Display over other apps” so the lesson can appear over any app.</string>
+    <string name="permission_notifications_desc">Allow notifications to see that the lock is running.</string>
+    <string name="permission_grant">Grant permission</string>
+
+    <string name="try_now">▶  Try it now</string>
+
+    <!-- Lock screen -->
+    <string name="lock_build_word">Spell the word!</string>
+    <string name="lock_well_done">Well done! 🎉</string>
+
+    <!-- Recordings -->
+    <string name="recordings_title">My voice</string>
+    <string name="recordings_hint">Tap 🎤 to start recording and again to stop. ▶ plays what the child will hear.</string>
+    <string name="recordings_custom">Your voice</string>
+    <string name="recordings_letters">Letters</string>
+    <string name="recordings_words">Words</string>
+    <string name="recordings_phrases">Phrases</string>
+    <string name="phrase_praise">Praise</string>
+    <string name="phrase_try_again">Try again</string>
+    <string name="mic_permission_denied">Recording needs access to the microphone.</string>
+    <string name="recording_failed">Could not start recording.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Lesson timer</string>
+    <string name="notification_title">ABC is keeping time</string>
+    <string name="notification_text">A lesson every %1$d min</string>
+</resources>

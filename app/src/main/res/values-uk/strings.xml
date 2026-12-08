@@ -1,0 +1,72 @@
+<resources>
+    <!-- Ukrainian UI, used when the Ukrainian alphabet is chosen. -->
+    <string name="app_name">Абетка</string>
+
+    <!-- Settings -->
+    <string name="settings_subtitle">Налаштування для батьків</string>
+    <string name="status_active">Увімкнено · заняття кожні %1$d хв</string>
+    <string name="status_inactive">Блокування вимкнено</string>
+
+    <string name="section_lock">Блокування екрана</string>
+    <string name="lock_enable">Увімкнути блокування</string>
+    <string name="lock_enable_hint">Через заданий час екран блокується. Щоб розблокувати, дитина має скласти коротке слово.</string>
+    <string name="lock_interval">Як часто блокувати</string>
+    <string name="minutes_short">%1$d хв</string>
+
+    <string name="section_difficulty">Складність</string>
+    <string name="difficulty_easy">Легкий</string>
+    <string name="difficulty_medium">Середній</string>
+    <string name="difficulty_hard">Складний</string>
+    <string name="difficulty_master">Майстер</string>
+    <string name="difficulty_easy_desc">Дитина бачить коротке слово сірим кольором і по черзі знаходить його літери серед десяти. Знайдена літера розфарбовується.</string>
+    <string name="difficulty_medium_desc">Те саме складання слова, але помилкові літери не згасають. Після двох помилок слово треба складати спочатку.</string>
+    <string name="difficulty_hard_desc">Літери слова приховані: дитина лише чує їх і знаходить серед десяти. Знайдена літера з’являється у слові. Після двох помилок слово треба складати спочатку.</string>
+    <string name="difficulty_master_desc">Дитина чує тільки слово, без підказок літер, і складає його сама. Знайдені літери з’являються у слові. Після двох помилок слово треба складати спочатку.</string>
+    <string name="level_auto">Підвищувати рівень автоматично</string>
+    <string name="level_unlocks_needed">Скільки разів успішно розблокувати, щоб перейти на наступний рівень:</string>
+    <string name="level_progress">До рівня «%1$s»: %2$d з %3$d</string>
+    <string name="level_top">Це найвищий доступний рівень 🏆</string>
+    <string name="coming_soon">Скоро</string>
+
+    <string name="section_alphabet">Абетка</string>
+
+    <string name="section_sound">Озвучення</string>
+    <string name="tts_initializing">Перевіряємо синтез мовлення…</string>
+    <string name="tts_ready">Синтез мовлення готовий ✅</string>
+    <string name="tts_missing_data">Голос для цієї мови не встановлено. Встановіть його або запишіть свій голос.</string>
+    <string name="tts_unavailable">Синтез мовлення недоступний. Запишіть свій голос 🎤</string>
+    <string name="tts_install">Встановити голос</string>
+    <string name="sound_priority_hint">Ваші записи звучать замість синтезованого голосу. Діти найкраще реагують на голос мами чи тата!</string>
+    <string name="prompt_repeat">Повторювати підказку кожні</string>
+    <string name="seconds_short">%1$d с</string>
+    <string name="prompt_repeat_hint">Поки дитина шукає літеру, голос повторює її назву. На рівні «Майстер» повторюється слово.</string>
+    <string name="record_own_voice">🎤 Записати свій голос</string>
+
+    <string name="section_permissions">Потрібен дозвіл</string>
+    <string name="permission_overlay_desc">Дозвольте «Показ поверх інших програм», щоб заняття з’являлося поверх будь-якої програми.</string>
+    <string name="permission_notifications_desc">Дозвольте сповіщення, щоб бачити, що блокування працює.</string>
+    <string name="permission_grant">Надати дозвіл</string>
+
+    <string name="try_now">▶  Спробувати зараз</string>
+
+    <!-- Lock screen -->
+    <string name="lock_build_word">Склади слово!</string>
+    <string name="lock_well_done">Молодець! 🎉</string>
+
+    <!-- Recordings -->
+    <string name="recordings_title">Мій голос</string>
+    <string name="recordings_hint">Натисніть 🎤, щоб почати запис, і ще раз, щоб зупинити. ▶ відтворює те, що почує дитина.</string>
+    <string name="recordings_custom">Свій голос</string>
+    <string name="recordings_letters">Літери</string>
+    <string name="recordings_words">Слова</string>
+    <string name="recordings_phrases">Фрази</string>
+    <string name="phrase_praise">Похвала</string>
+    <string name="phrase_try_again">Спробуй ще</string>
+    <string name="mic_permission_denied">Без доступу до мікрофона записати голос не вийде.</string>
+    <string name="recording_failed">Не вдалося почати запис.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Таймер занять</string>
+    <string name="notification_title">Абетка стежить за часом</string>
+    <string name="notification_text">Заняття кожні %1$d хв</string>
+</resources>
